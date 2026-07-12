@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "free-llm-collection-mcp"
+version = "0.1.0"
+description = "Free-LLM-Collection MCP Server - 免费大模型 API 合集的 MCP 服务"
+readme = "Free-LLM-MCP接入说明.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = [
+    "mcp>=1.3.0",
+]
+
+[project.scripts]
+free-llm-collection-mcp = "free_llm_mcp_server:main"
+
+[tool.setuptools]
+py-modules = ["free_llm_mcp_server", "free_llm_collection"]
